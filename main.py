@@ -1,10 +1,11 @@
 """
 Main entry point for the Python project.
-Demonstrates usage of calculator, string_utils, and data_processor modules.
+Demonstrates usage of calculator, string_utils, data_processor, and math_utils modules.
 """
 from calculator import add, subtract, multiply, divide, power
 from string_utils import reverse_string, count_words, capitalize_words, is_palindrome, remove_vowels
 from data_processor import find_average, find_max_min, filter_even_numbers, sort_by_length, group_by_first_letter
+from math_utils import factorial, fibonacci, is_prime, greatest_common_divisor, least_common_multiple
 
 
 def demo_calculator():
@@ -48,6 +49,26 @@ def demo_data_processor():
     print(f"Grouped by first letter: {group_by_first_letter(words)}")
 
 
+def demo_math_utils():
+    """Demonstrate advanced math utility functions."""
+    print("\n=== Math Utils Demo ===")
+    
+    n = 5
+    print(f"Factorial of {n}: {factorial(n)}")
+    
+    fib_count = 10
+    print(f"First {fib_count} Fibonacci numbers: {fibonacci(fib_count)}")
+    
+    test_numbers = [17, 18, 19, 20]
+    print(f"\nPrime number check:")
+    for num in test_numbers:
+        print(f"  {num} is prime: {is_prime(num)}")
+    
+    a, b = 48, 18
+    print(f"\nGCD of {a} and {b}: {greatest_common_divisor(a, b)}")
+    print(f"LCM of {a} and {b}: {least_common_multiple(a, b)}")
+
+
 def main():
     """Main function to run all demonstrations."""
     print("=" * 50)
@@ -57,6 +78,7 @@ def main():
     demo_calculator()
     demo_string_utils()
     demo_data_processor()
+    demo_math_utils()
     
     print("\n" + "=" * 50)
     print("Demo completed!")
